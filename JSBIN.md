@@ -11,3 +11,13 @@ That is, access c:\Windows\System32\Drivers\etc\hosts using an editor started wi
 ```
 192.168.0.182     jsbin.ed
 ```
+
+## Configuration issues
+
+### HTTP password
+
+jsbin requires users to setup an account with a name and password. Currently jsbin is running on http:// but modern browsers complain if you try to set a password without using https:// This can be bypassed in Firefox by setting a configuration variable (using about:config):
+
+```
+security.insecure_password.ui.enabled   false
+```
