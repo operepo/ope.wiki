@@ -1,4 +1,4 @@
-On this page you will find support documents and videos for the OPE framework.
+On this page you will find support documents and videos for the OPE framework. If you have any feedback regarding the content below you can contact Andy Duckworth at [aduckworth@sbctc.edu](mailto:aduckworth@sbctc.edu).
 
 # OPE Docker Server Setup
 * [Document 1: Setup OPE Docker Server](https://docs.google.com/document/d/1Ms-si0xMo7QPhWXRrwadTSKYZvBh5wm3nyd_nNxnWHA/edit?usp=sharing)
